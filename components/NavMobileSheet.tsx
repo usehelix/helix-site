@@ -11,6 +11,7 @@ const links = [
   { href: '#use-cases', label: 'Use cases' },
   { href: '/docs', label: 'Docs' },
   { href: '/research', label: 'Research' },
+  { href: '/kids-lab', label: 'Community' },
 ]
 
 export function NavMobileSheet() {

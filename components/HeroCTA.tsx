@@ -6,7 +6,10 @@ export function HeroCTA() {
   return (
     <Reveal>
       <div className="mb-[22px] flex flex-wrap justify-center gap-2.5">
-        <Button variant="indigo" size="lg" href={LINKS.calendly} external>
+        <Button variant="indigo" size="lg" href="/demo">
+          ▶ See it work — 90-second interactive demo
+        </Button>
+        <Button variant="secondary" size="lg" href={LINKS.calendly} external>
           Book a demo →
         </Button>
         <Button variant="secondary" size="lg" href="#benchmark">
