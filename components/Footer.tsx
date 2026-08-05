@@ -14,6 +14,7 @@ const product: FooterLink[] = [
 const resources: FooterLink[] = [
   { label: 'Documentation', href: '/docs' },
   { label: 'Research', href: '/research' },
+  { label: 'Published article', href: '/article' },
   { label: 'GitHub', href: LINKS.github, external: true },
 ]
 

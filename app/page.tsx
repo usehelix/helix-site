@@ -5,6 +5,7 @@ import { Benchmark } from '@/components/Benchmark'
 import { HowItWorks } from '@/components/HowItWorks'
 import { CodeIntegration } from '@/components/CodeIntegration'
 import { UseCases } from '@/components/UseCases'
+import { PublishedArticle } from '@/components/PublishedArticle'
 import { FAQ } from '@/components/FAQ'
 import { CTAStrip } from '@/components/CTAStrip'
 import { Footer } from '@/components/Footer'
@@ -23,6 +24,7 @@ export default function HomePage() {
         <HowItWorks />
         <CodeIntegration />
         <UseCases />
+        <PublishedArticle />
         <FAQ />
         <CTAStrip />
       </main>

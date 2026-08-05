@@ -204,7 +204,7 @@ export function CodeBlock({
           {filename && <span>{filename}</span>}
         </div>
       )}
-      <div className="px-[26px] py-[22px] font-mono text-[12.5px] leading-[1.9] text-zinc-300">
+      <div className="overflow-x-auto px-[26px] py-[22px] font-mono text-[12.5px] leading-[1.9] text-zinc-300">
         {children}
       </div>
     </div>

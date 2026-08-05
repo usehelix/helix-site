@@ -11,6 +11,7 @@ const links = [
   { href: '#use-cases', label: 'Use cases' },
   { href: '/docs', label: 'Docs' },
   { href: '/research', label: 'Research' },
+  { href: '/article', label: 'Article' },
   { href: '/kids-lab', label: 'Community' },
 ]
 
@@ -38,14 +39,14 @@ export function NavMobileSheet() {
         aria-label="Open menu"
         aria-expanded={open}
         onClick={() => setOpen(true)}
-        className="inline-flex h-9 w-9 items-center justify-center rounded-md text-fg-2 transition-colors hover:bg-bg-card hover:text-fg min-[880px]:hidden"
+        className="inline-flex h-9 w-9 items-center justify-center rounded-md text-fg-2 transition-colors hover:bg-bg-card hover:text-fg min-[980px]:hidden"
       >
         <Menu size={18} strokeWidth={1.75} />
       </button>
 
       {open ? (
         <div
-          className="fixed inset-0 z-[60] h-screen w-screen bg-white min-[880px]:hidden"
+          className="fixed inset-0 z-[60] h-screen w-screen bg-white min-[980px]:hidden"
           role="dialog"
           aria-modal="true"
         >
