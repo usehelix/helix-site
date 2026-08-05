@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { Reveal } from '@/components/ui/Reveal'
 import { SectionEyebrow } from '@/components/ui/SectionEyebrow'
 import { Button } from '@/components/ui/Button'
-import { ARTICLE, METRICS, SNAPSHOT_DATE } from '@/lib/article'
+import { ARTICLE, METRICS, SNAPSHOT_DATE, ENDORSEMENT } from '@/lib/article'
 
 export function PublishedArticle() {
   return (
@@ -71,6 +71,16 @@ export function PublishedArticle() {
                   </div>
                 ))}
               </dl>
+
+              <figure className="mb-6 border-l-2 border-indigo pl-4">
+                <blockquote className="text-[14.5px] font-medium leading-[1.5] tracking-[-0.01em] text-fg">
+                  &ldquo;{ENDORSEMENT.pullQuote}&rdquo;
+                </blockquote>
+                <figcaption className="mt-1.5 text-[12.5px] leading-[1.45] text-fg-3">
+                  {ENDORSEMENT.name} — {ENDORSEMENT.role}, {ENDORSEMENT.org}; co-author of the x402
+                  whitepaper
+                </figcaption>
+              </figure>
 
               <div className="mb-4 flex flex-wrap gap-2.5">
                 <Button variant="primary" size="md" href="/article">

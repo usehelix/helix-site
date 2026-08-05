@@ -19,6 +19,30 @@ export const ARTICLE = {
 
 export const SNAPSHOT_DATE = 'August 4, 2026'
 
+/*
+  Quote-post from Kevin Leffew. He is a co-author of the x402 whitepaper, which
+  is why his read of the piece is worth surfacing above the general reception.
+  `org` is his employer, not a co-signer — Coinbase Developer Platform as an
+  account did not post this, so don't render it as an organizational endorsement.
+*/
+export const ENDORSEMENT = {
+  name: 'Kevin Leffew',
+  handle: '@kleffew94',
+  href: 'https://x.com/kleffew94',
+  role: 'GTM Lead',
+  org: 'Coinbase Developer Platform',
+  orgHref: 'https://x.com/CoinbaseDev',
+  credential: 'Co-author of the x402 whitepaper',
+  url: 'https://x.com/kleffew94/status/2044089936983556422',
+  postedOn: 'April 14, 2026',
+  views: '8,474',
+  quote:
+    'As agents start paying for APIs, data, and compute via x402, reliability becomes an economic problem too, not just a reasoning one.\n\nHelix points at an important next layer: agents that don’t just pay autonomously, but learn from failures and improve how they spend over time.',
+  /** Short form for the homepage card. */
+  pullQuote: 'Helix points at an important next layer.',
+  screenshot: '/press/x-coinbase-quote.png',
+} as const
+
 export type Metric = { value: string; label: string; detail?: string }
 
 export const METRICS: Metric[] = [
