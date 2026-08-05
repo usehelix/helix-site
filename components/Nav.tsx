@@ -10,6 +10,7 @@ const middleLinks = [
   { href: '#use-cases', label: 'Use cases' },
   { href: '/docs', label: 'Docs' },
   { href: '/research', label: 'Research' },
+  { href: '/article', label: 'Article' },
   { href: '/kids-lab', label: 'Community' },
 ]
 
@@ -22,7 +23,7 @@ export function Nav() {
           <span className="text-[15px] font-semibold tracking-[-0.015em]">Helix</span>
         </Link>
 
-        <div className="hidden flex-1 items-center gap-7 min-[880px]:flex">
+        <div className="hidden flex-1 items-center gap-7 min-[980px]:flex">
           {middleLinks.map((l) => (
             <Link
               key={l.label}
@@ -35,10 +36,10 @@ export function Nav() {
         </div>
 
         <div className="flex items-center gap-2">
-          <Button variant="ghost" size="sm" href={LINKS.github} external className="hidden min-[880px]:inline-flex">
+          <Button variant="ghost" size="sm" href={LINKS.github} external className="hidden min-[980px]:inline-flex">
             GitHub
           </Button>
-          <Button variant="primary" size="sm" href={LINKS.calendly} external className="hidden min-[880px]:inline-flex">
+          <Button variant="primary" size="sm" href={LINKS.calendly} external className="hidden min-[980px]:inline-flex">
             Book a demo →
           </Button>
           <NavMobileSheet />
