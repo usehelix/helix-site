@@ -7,7 +7,7 @@ import { SectionEyebrow } from '@/components/ui/SectionEyebrow'
 import { Button } from '@/components/ui/Button'
 import { CodeBlock, Code, TS, Bash } from '@/components/docs/CodeBlock'
 import { CommentWall } from '@/components/article/CommentWall'
-import { ARTICLE, METRICS, SNAPSHOT_DATE, COMMENTS } from '@/lib/article'
+import { ARTICLE, METRICS, SNAPSHOT_DATE, COMMENTS, ENDORSEMENT } from '@/lib/article'
 import { LINKS } from '@/lib/config'
 
 export const metadata: Metadata = {
@@ -399,6 +399,71 @@ await safe(args);`}</TS>
             page can be checked against the source.
           </p>
 
+          {/* Quote-post from a named x402 author — the strongest single signal. */}
+          <figure className="mb-6 overflow-hidden rounded-[12px] border border-indigo/25 bg-indigo-soft">
+            <div className="grid md:grid-cols-[1fr_300px]">
+              <div className="p-7">
+                <div className="mb-4 font-mono text-[11px] uppercase tracking-[0.06em] text-indigo">
+                  Quoted by
+                </div>
+                <blockquote className="mb-5 whitespace-pre-line text-[16px] leading-[1.6] tracking-[-0.01em] text-fg">
+                  {ENDORSEMENT.quote}
+                </blockquote>
+                <figcaption className="text-[13.5px] leading-[1.55] text-fg-2">
+                  <a
+                    href={ENDORSEMENT.href}
+                    target="_blank"
+                    rel="noopener"
+                    className="font-semibold text-fg no-underline hover:text-indigo"
+                  >
+                    {ENDORSEMENT.name}
+                  </a>{' '}
+                  <span className="font-mono text-[12.5px] text-fg-3">{ENDORSEMENT.handle}</span>
+                  <br />
+                  {ENDORSEMENT.role},{' '}
+                  <a
+                    href={ENDORSEMENT.orgHref}
+                    target="_blank"
+                    rel="noopener"
+                    className="text-fg-2 no-underline hover:text-indigo"
+                  >
+                    {ENDORSEMENT.org}
+                  </a>
+                  <span className="mx-1.5 text-fg-4">·</span>
+                  {ENDORSEMENT.credential}
+                </figcaption>
+                <div className="mt-4 flex flex-wrap items-center gap-x-3 font-mono text-[11.5px] text-fg-3">
+                  <span>
+                    {ENDORSEMENT.postedOn} · {ENDORSEMENT.views} views
+                  </span>
+                  <a
+                    href={ENDORSEMENT.url}
+                    target="_blank"
+                    rel="noopener"
+                    className="text-indigo no-underline hover:underline"
+                  >
+                    View on X ↗
+                  </a>
+                </div>
+              </div>
+              {/* contain, not cover — the value of this asset is that it stays readable. */}
+              <a
+                href={ENDORSEMENT.url}
+                target="_blank"
+                rel="noopener"
+                className="relative block min-h-[300px] border-t border-indigo/15 bg-code-bg p-3 md:border-l md:border-t-0"
+              >
+                <Image
+                  src={ENDORSEMENT.screenshot}
+                  alt={`Screenshot of ${ENDORSEMENT.name} (${ENDORSEMENT.handle}) quote-posting the Helix article on X`}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 300px"
+                  className="object-contain p-3"
+                />
+              </a>
+            </div>
+          </figure>
+
           <dl className="grid grid-cols-2 gap-x-6 gap-y-6 rounded-[12px] border border-border bg-bg-muted p-7 sm:grid-cols-4">
             {METRICS.map((m) => (
               <div key={m.label}>
@@ -444,11 +509,15 @@ await safe(args);`}</TS>
             <div className="mb-2.5 font-mono text-[11px] uppercase tracking-[0.06em] text-fg-3">
               Cite it like this
             </div>
-            <p className="font-mono text-[13px] leading-[1.75] text-fg-2">
+            {/* break-words so the trailing URL can't push the page wider on mobile. */}
+            <p className="break-words font-mono text-[13px] leading-[1.75] text-fg-2">
               &ldquo;{ARTICLE.title}&rdquo; — Helix, published {ARTICLE.publishedOn} on X.{' '}
               <span className="text-fg">178K impressions</span>, 363 likes, 57 reposts, 199
-              bookmarks and 61 replies as of {SNAPSHOT_DATE}, with no paid distribution.{' '}
-              {ARTICLE.url}
+              bookmarks and 61 replies as of {SNAPSHOT_DATE}, with no paid distribution. Quoted by{' '}
+              <span className="text-fg">
+                {ENDORSEMENT.name}, {ENDORSEMENT.role} at {ENDORSEMENT.org}
+              </span>{' '}
+              and co-author of the x402 whitepaper. {ARTICLE.url}
             </p>
           </div>
         </section>
